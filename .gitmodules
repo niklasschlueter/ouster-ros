@@ -1,3 +1,4 @@
 [submodule "ouster-sdk"]
 	path = ouster-ros/ouster-sdk
 	url = https://github.com/niklasschlueter/ouster-sdk.git
+	branch = jackal
